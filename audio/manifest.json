@@ -1,0 +1,189 @@
+{
+ "breathing": [
+  "sfx/breathing_0.mp3"
+ ],
+ "cough": [
+  "sfx/cough_0.mp3",
+  "sfx/cough_1.mp3",
+  "sfx/cough_2.mp3"
+ ],
+ "door_blast_close": [
+  "sfx/door_blast_close_0.mp3"
+ ],
+ "door_blast_open": [
+  "sfx/door_blast_open_0.mp3"
+ ],
+ "door_cell_close": [
+  "sfx/door_cell_close_0.mp3",
+  "sfx/door_cell_close_1.mp3"
+ ],
+ "door_cell_open": [
+  "sfx/door_cell_open_0.mp3",
+  "sfx/door_cell_open_1.mp3"
+ ],
+ "door_gate_close": [
+  "sfx/door_gate_close_0.mp3"
+ ],
+ "door_gate_open": [
+  "sfx/door_gate_open_0.mp3"
+ ],
+ "door_locker_close": [
+  "sfx/door_locker_close_0.mp3",
+  "sfx/door_locker_close_1.mp3"
+ ],
+ "door_locker_open": [
+  "sfx/door_locker_open_0.mp3",
+  "sfx/door_locker_open_1.mp3"
+ ],
+ "door_swing_close": [
+  "sfx/door_swing_close_0.mp3",
+  "sfx/door_swing_close_1.mp3"
+ ],
+ "door_swing_open": [
+  "sfx/door_swing_open_0.mp3",
+  "sfx/door_swing_open_1.mp3"
+ ],
+ "drip": [
+  "sfx/drip_0.wav",
+  "sfx/drip_1.wav",
+  "sfx/drip_2.wav"
+ ],
+ "groan": [
+  "sfx/groan_0.mp3",
+  "sfx/groan_1.mp3"
+ ],
+ "guard_krause_alarm": [
+  "voice/guard_krause_alarm_0.mp3",
+  "voice/guard_krause_alarm_1.mp3"
+ ],
+ "guard_krause_catch": [
+  "voice/guard_krause_catch_0.mp3",
+  "voice/guard_krause_catch_1.mp3"
+ ],
+ "guard_krause_chase": [
+  "voice/guard_krause_chase_0.mp3",
+  "voice/guard_krause_chase_1.mp3",
+  "voice/guard_krause_chase_2.mp3",
+  "voice/guard_krause_chase_3.mp3",
+  "voice/guard_krause_chase_4.mp3"
+ ],
+ "guard_krause_lost": [
+  "voice/guard_krause_lost_0.mp3",
+  "voice/guard_krause_lost_1.mp3",
+  "voice/guard_krause_lost_2.mp3"
+ ],
+ "guard_krause_search": [
+  "voice/guard_krause_search_0.mp3",
+  "voice/guard_krause_search_1.mp3",
+  "voice/guard_krause_search_2.mp3",
+  "voice/guard_krause_search_3.mp3"
+ ],
+ "guard_krause_spot": [
+  "voice/guard_krause_spot_0.mp3",
+  "voice/guard_krause_spot_1.mp3",
+  "voice/guard_krause_spot_2.mp3",
+  "voice/guard_krause_spot_3.mp3",
+  "voice/guard_krause_spot_4.mp3"
+ ],
+ "guard_morrow_alarm": [
+  "voice/guard_morrow_alarm_0.mp3",
+  "voice/guard_morrow_alarm_1.mp3"
+ ],
+ "guard_morrow_catch": [
+  "voice/guard_morrow_catch_0.mp3",
+  "voice/guard_morrow_catch_1.mp3"
+ ],
+ "guard_morrow_chase": [
+  "voice/guard_morrow_chase_0.mp3",
+  "voice/guard_morrow_chase_1.mp3",
+  "voice/guard_morrow_chase_2.mp3",
+  "voice/guard_morrow_chase_3.mp3",
+  "voice/guard_morrow_chase_4.mp3"
+ ],
+ "guard_morrow_lost": [
+  "voice/guard_morrow_lost_0.mp3",
+  "voice/guard_morrow_lost_1.mp3",
+  "voice/guard_morrow_lost_2.mp3"
+ ],
+ "guard_morrow_search": [
+  "voice/guard_morrow_search_0.mp3",
+  "voice/guard_morrow_search_1.mp3",
+  "voice/guard_morrow_search_2.mp3",
+  "voice/guard_morrow_search_3.mp3"
+ ],
+ "guard_morrow_spot": [
+  "voice/guard_morrow_spot_0.mp3",
+  "voice/guard_morrow_spot_1.mp3",
+  "voice/guard_morrow_spot_2.mp3",
+  "voice/guard_morrow_spot_3.mp3",
+  "voice/guard_morrow_spot_4.mp3"
+ ],
+ "keys": [
+  "sfx/keys_0.wav",
+  "sfx/keys_1.wav",
+  "sfx/keys_2.wav",
+  "sfx/keys_3.wav"
+ ],
+ "knock": [
+  "sfx/knock_0.wav",
+  "sfx/knock_1.wav",
+  "sfx/knock_2.wav",
+  "sfx/knock_3.wav"
+ ],
+ "paper": [
+  "sfx/paper_0.wav",
+  "sfx/paper_1.wav",
+  "sfx/paper_2.wav"
+ ],
+ "prisoner_mumble": [
+  "voice/prisoner_mumble_0.mp3",
+  "voice/prisoner_mumble_1.mp3",
+  "voice/prisoner_mumble_2.mp3",
+  "voice/prisoner_mumble_3.mp3",
+  "voice/prisoner_mumble_4.mp3"
+ ],
+ "prisoner_shout": [
+  "voice/prisoner_shout_0.mp3",
+  "voice/prisoner_shout_1.mp3",
+  "voice/prisoner_shout_2.mp3"
+ ],
+ "prisoner_whisper": [
+  "voice/prisoner_whisper_0.mp3",
+  "voice/prisoner_whisper_1.mp3",
+  "voice/prisoner_whisper_2.mp3",
+  "voice/prisoner_whisper_3.mp3"
+ ],
+ "rattle": [
+  "sfx/rattle_0.mp3",
+  "sfx/rattle_1.mp3"
+ ],
+ "servo": [
+  "sfx/servo_0.wav"
+ ],
+ "step_hard_run": [
+  "sfx/step_hard_run_0.wav",
+  "sfx/step_hard_run_1.wav",
+  "sfx/step_hard_run_2.wav",
+  "sfx/step_hard_run_3.wav",
+  "sfx/step_hard_run_4.wav"
+ ],
+ "step_hard_walk": [
+  "sfx/step_hard_walk_0.wav",
+  "sfx/step_hard_walk_1.wav",
+  "sfx/step_hard_walk_2.wav",
+  "sfx/step_hard_walk_3.wav",
+  "sfx/step_hard_walk_4.wav"
+ ],
+ "step_metal_run": [
+  "sfx/step_metal_run_0.wav",
+  "sfx/step_metal_run_1.wav",
+  "sfx/step_metal_run_2.wav",
+  "sfx/step_metal_run_3.wav"
+ ],
+ "step_metal_walk": [
+  "sfx/step_metal_walk_0.wav",
+  "sfx/step_metal_walk_1.wav",
+  "sfx/step_metal_walk_2.wav",
+  "sfx/step_metal_walk_3.wav"
+ ]
+}
